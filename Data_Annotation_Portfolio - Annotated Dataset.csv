@@ -1,121 +1,101 @@
-Message_ID,Customer_Message,Intent_Label,Annotation_Reason,Confidence_Level,Quality_Check_Status
-MSG-001,Could you share the live tracking link for my order #48291? It still says awaiting pickup.,ORDER_TRACKING,Customer requests a live tracking link to check the current transit status of their order.,High,Passed
-MSG-002,I placed an order ten minutes ago by mistake—please cancel it before it ships.,CANCELLATION,Customer explicitly requests to cancel a recently placed order before shipment.,High,Passed
-MSG-003,My credit card was charged twice for the same checkout session. Can you reverse the extra charge?,PAYMENT_ISSUE,Customer reports a duplicate checkout charge on their credit card and requests a reversal.,High,Passed
-MSG-004,The wireless earbuds I received yesterday won't pair with any device and the left bud has no audio.,PRODUCT_ISSUE,Customer reports a malfunctioning product with pairing failure and no audio in one earbud.,High,Passed
-MSG-005,I forgot my password and the reset link keeps saying my token has expired.,ACCOUNT_ISSUE,Customer cannot reset their account password because the password reset token has expired.,High,Passed
-MSG-006,I'd like to return the winter jacket because the zipper feels flimsy and get a full refund.,REFUND_RETURN,Customer explicitly requests to return a purchased jacket and receive a full refund.,High,Passed
-MSG-007,"The courier marked my parcel as delivered at 2 PM, but nothing is at my front door or mailroom.",DELIVERY_ISSUE,Customer reports a false delivery status where the parcel was marked delivered but not received.,High,Passed
-MSG-008,Where is my package right now? The estimated arrival date passed two days ago without an update.,ORDER_TRACKING,Customer asks for the current location and tracking update of an overdue package.,Medium,Passed
-MSG-009,Need to cancel my monthly coffee subscription immediately before tomorrow's renewal.,CANCELLATION,Customer requests immediate cancellation of a recurring subscription before the next billing cycle.,High,Passed
-MSG-010,"Every time I try to pay via UPI, the checkout page freezes and throws a gateway timeout error.",PAYMENT_ISSUE,Customer experiences a checkout payment gateway timeout error when attempting to pay via UPI.,High,Passed
-MSG-011,"The blender jar arrived with a hairline crack near the base, so I haven't plugged it in.",PRODUCT_ISSUE,Customer reports receiving a physically damaged product with a cracked blender jar.,High,Passed
-MSG-012,My account got locked after three failed login attempts—how do I unlock it?,ACCOUNT_ISSUE,Customer is locked out of their account after failed login attempts and asks how to regain access.,High,Passed
-MSG-013,"It's been seven business days since you received my returned sneakers, and my refund still hasn't hit my bank.",REFUND_RETURN,Customer inquires about a delayed refund after their returned item was already received.,High,Passed
-MSG-014,"The delivery driver left my box out in heavy rain instead of under the porch cover, and the packaging is soaked.",DELIVERY_ISSUE,Customer reports improper courier drop-off in heavy rain resulting in soaked outer packaging.,High,Passed
-MSG-015,Has order #90314 left your warehouse yet? I need it before Friday's event.,ORDER_TRACKING,Customer asks whether their order has been dispatched from the warehouse yet.,High,Passed
-MSG-016,Please stop shipment on order #77102; I found the same item locally and no longer need it.,CANCELLATION,Customer requests to stop and cancel an order before shipment because the item is no longer needed.,High,Passed
-MSG-017,Why was my debit card declined when I have sufficient balance and international transactions enabled?,PAYMENT_ISSUE,Customer asks why their debit card payment was declined despite sufficient funds and enabled settings.,High,Passed
-MSG-018,The smartwatch screen flickers constantly right out of the box even after a full charge.,PRODUCT_ISSUE,Customer reports a hardware defect where a new smartwatch screen flickers continuously.,High,Passed
-MSG-019,I changed my phone number and now I can't receive the two-factor authentication OTP to log in.,ACCOUNT_ISSUE,Customer cannot log in because 2FA OTP codes are not being received after a phone number change.,High,Passed
-MSG-020,How do I generate a prepaid return label for the desk lamp that doesn't fit my space?,REFUND_RETURN,Customer asks how to generate a prepaid return label to send back an unwanted item.,High,Passed
-MSG-021,My parcel has been stuck at the regional sorting hub in Chennai for five days straight.,DELIVERY_ISSUE,Customer reports a five-day transit delay with the parcel stalled at a regional sorting hub.,Medium,Passed
-MSG-022,Can you tell me which courier partner is handling my shipment #55320?,ORDER_TRACKING,Customer asks for the name of the courier partner handling their active shipment.,High,Passed
-MSG-023,I accidentally ordered two units of the skincare serum—please cancel one of them.,CANCELLATION,Customer requests partial cancellation of one duplicate unit from an order.,High,Passed
-MSG-024,"My promo code discount didn't apply at checkout, so I was billed the full amount.",PAYMENT_ISSUE,Customer reports a billing discrepancy where a promo code discount failed to apply at checkout.,High,Passed
-MSG-025,One of the ceramic mugs in my four-pack set arrived shattered into pieces.,PRODUCT_ISSUE,Customer reports receiving a broken ceramic mug inside their product set.,High,Passed
-MSG-026,"I'm trying to update my registered email address, but the verification email never arrives.",ACCOUNT_ISSUE,Customer cannot update their account email address because the verification email is not arriving.,High,Passed
-MSG-027,I sent back the defective keyboard last week; when will the refund be credited to my wallet?,REFUND_RETURN,Customer asks for the timeline of a pending wallet refund for a returned defective item.,High,Passed
-MSG-028,The delivery agent refused to come up to the third floor and marked the attempt as customer unavailable.,DELIVERY_ISSUE,Customer reports improper courier behavior and a false failed-delivery attempt.,High,Passed
-MSG-029,Tracking number TRK88219 isn't showing any movement on the carrier's website.,ORDER_TRACKING,Customer reports that their tracking number shows no movement and seeks a status update.,High,Passed
-MSG-030,Is it still possible to cancel order #61904 if the status says 'Preparing for Dispatch'?,CANCELLATION,Customer asks whether an order currently being prepared for dispatch can still be canceled.,High,Passed
-MSG-031,"The payment deducted from my bank account, yet your app still shows the order as 'Payment Pending'.",PAYMENT_ISSUE,Customer reports a payment sync failure where funds were deducted but the order remains pending.,High,Passed
-MSG-032,The fabric on this t-shirt has a noticeable tear along the left seam straight out of the bag.,PRODUCT_ISSUE,Customer reports receiving a torn garment with a seam defect out of the package.,High,Passed
-MSG-033,Someone seems to have logged into my profile from an unknown city; please help me secure my account.,ACCOUNT_ISSUE,Customer suspects unauthorized account access from an unknown location and requests security help.,High,Passed
-MSG-034,I'd prefer a refund to my original payment method rather than store credit for my return.,REFUND_RETURN,Customer requests that their return refund be issued to the original payment method instead of store credit.,High,Passed
-MSG-035,"My package was delivered to the wrong street number—the photo proof shows a blue gate, and mine is white.",DELIVERY_ISSUE,Customer reports that the courier delivered their parcel to an incorrect street address.,High,Passed
-MSG-036,When will my pre-ordered novel be dispatched? Release day was yesterday.,ORDER_TRACKING,Customer asks for the dispatch timeline of a pre-ordered item past its release date.,High,Passed
-MSG-037,"Cancel my entire order #33489 right away, I entered the wrong shipping address.",CANCELLATION,Customer requests immediate cancellation of an entire order due to an incorrect shipping address.,High,Passed
-MSG-038,I can't remove an expired Visa card from my saved payment methods—the delete button does nothing.,ACCOUNT_ISSUE,Customer cannot delete an expired card from saved profile settings because the delete button is unresponsive.,Medium,Passed
-MSG-039,The power bank heats up dangerously within five minutes of charging my phone.,PRODUCT_ISSUE,Customer reports a safety and malfunction defect where a power bank overheats rapidly.,High,Passed
-MSG-040,Why does my account keep logging me out every time I switch tabs on the mobile app?,ACCOUNT_ISSUE,Customer experiences repeated unexpected account logouts when switching tabs in the mobile app.,High,Passed
-MSG-041,"Can I exchange these running shoes for one size larger, or do I need to return and reorder?",REFUND_RETURN,Customer asks about exchanging shoes for a different size or returning and reordering.,High,Passed
-MSG-042,"I paid extra for next-day express shipping, yet my order is now scheduled for four days later.",DELIVERY_ISSUE,Customer reports a significant shipping delay despite paying for next-day express delivery.,High,Passed
-MSG-043,Could you check the current transit status of order #19472? The app hasn't refreshed since Monday.,ORDER_TRACKING,Customer requests a transit status check because app tracking has not updated.,High,Passed
-MSG-044,Please cancel my pending replacement order; the original item finally showed up today.,CANCELLATION,Customer requests to cancel a pending replacement order because the original item arrived.,High,Passed
-MSG-045,My gift card balance was wiped to zero after a failed transaction—please restore it.,PAYMENT_ISSUE,Customer reports their gift card balance was zeroed out after a failed payment and requests restoration.,High,Passed
-MSG-046,The moisturizer bottle arrived half-empty with a loose cap that leaked inside the box.,PRODUCT_ISSUE,"Customer reports receiving a defective, leaking moisturizer bottle that arrived half-empty.",High,Passed
-MSG-047,I can't sign in using Google SSO anymore; it throws an 'Account not linked' error.,ACCOUNT_ISSUE,Customer cannot sign in via Google SSO due to an account-linking error.,High,Passed
-MSG-048,"My return pickup was scheduled for yesterday, but nobody came to collect the parcel.",REFUND_RETURN,Customer reports a missed scheduled pickup for their return parcel.,Medium,Passed
-MSG-049,The delivery van never called me at the gate and just marked my order as 'Address Incomplete'.,DELIVERY_ISSUE,Customer reports a failed delivery attempt where the courier marked the address incomplete without calling.,High,Passed
-MSG-050,Any update on when order #84015 will reach my city?,ORDER_TRACKING,Customer asks for an estimated arrival update on when their order will reach their city.,High,Passed
-MSG-051,I want to cancel just the USB-C hub from my multi-item order while keeping the monitor stand.,CANCELLATION,Customer requests partial cancellation of one item from a multi-item order.,High,Passed
-MSG-052,Why am I seeing an unauthorized $19.99 charge on my statement from your store?,PAYMENT_ISSUE,Customer reports an unrecognized charge on their billing statement and asks for an explanation.,High,Passed
-MSG-053,The laptop sleeve stitching is unraveling after just two days of light use.,PRODUCT_ISSUE,Customer reports a product quality defect where stitching unraveled shortly after receipt.,High,Passed
-MSG-054,Please help me merge my two duplicate accounts so all my order history is in one place.,ACCOUNT_ISSUE,Customer requests assistance merging two duplicate user accounts.,High,Passed
-MSG-055,I returned the damaged headphones and have the drop-off receipt—how soon is the refund issued?,REFUND_RETURN,Customer asks how soon their refund will be processed after dropping off a returned item.,High,Passed
-MSG-056,The courier delivered only one of the two boxes in my shipment; where is the second box?,DELIVERY_ISSUE,Customer reports an incomplete delivery where only one of two expected boxes arrived.,High,Passed
-MSG-057,My order status has been stuck on 'Label Created' for 72 hours—has it actually been handed over to the carrier?,ORDER_TRACKING,Customer asks whether their order has been handed over to the carrier after tracking stalled on Label Created.,High,Passed
-MSG-058,Please cancel my pre-order for the gaming headset; I can't wait until next month.,CANCELLATION,Customer explicitly requests to cancel a pre-order due to the wait time.,High,Passed
-MSG-059,"I tried switching to NetBanking, but the bank redirect page keeps timing out.",PAYMENT_ISSUE,Customer experiences repeated bank redirect timeouts when attempting to pay via NetBanking.,High,Passed
-MSG-060,"The kettle lid doesn't snap shut properly, so steam escapes from the side when boiling.",PRODUCT_ISSUE,Customer reports a functional defect where the kettle lid fails to seal properly.,High,Passed
-MSG-061,I'm not able to access my saved wishlist or profile settings—everything shows a 403 error.,ACCOUNT_ISSUE,Customer encounters a 403 access error when trying to open their wishlist and profile settings.,High,Passed
-MSG-062,"If I return an item bought during the festive sale, do I still get the full amount I paid back?",REFUND_RETURN,Customer asks about the refund policy and amount for returning a sale-purchased item.,High,Passed
-MSG-063,"The delivery person asked for an OTP I never received, so he took my package back.",DELIVERY_ISSUE,Customer reports a failed delivery because the courier took the parcel back over a missing delivery OTP.,Medium,Passed
-MSG-064,Where can I view the real-time map tracking for my grocery delivery?,ORDER_TRACKING,Customer asks where to access real-time map tracking for their grocery order.,High,Passed
-MSG-065,"I need to cancel my order immediately—my card was charged, and I didn't authorize this purchase.",CANCELLATION,Customer requests immediate order cancellation while reporting an unauthorized card charge; flagged for multi-intent review.,Low,Needs Manual Review
-MSG-066,The EMI option isn't showing up at checkout even though my card is eligible.,PAYMENT_ISSUE,Customer reports that the EMI payment option is missing at checkout for an eligible card.,High,Passed
-MSG-067,The hardcover book I ordered has bent corners and several torn pages in the middle.,PRODUCT_ISSUE,Customer reports receiving a physically damaged book with bent corners and torn pages.,High,Passed
-MSG-068,How do I permanently delete my customer account and remove all stored personal data?,ACCOUNT_ISSUE,Customer asks how to permanently delete their account and erase stored personal data.,High,Passed
-MSG-069,"I initiated a return three days ago, but the refund status still says 'Awaiting Inspection'.",REFUND_RETURN,Customer checks on a pending return refund that remains stuck at the inspection stage.,High,Passed
-MSG-070,My package was supposed to arrive by 6 PM today; it's now 9 PM and there's no delivery update.,DELIVERY_ISSUE,Customer reports a missed delivery window past 6 PM with no subsequent delivery update.,Medium,Passed
-MSG-071,Can you confirm the exact delivery date for order #27581?,ORDER_TRACKING,Customer asks for confirmation of the exact expected delivery date for their order.,High,Passed
-MSG-072,Please cancel order #99201; the recipient moved out and won't be there to collect it.,CANCELLATION,Customer requests to cancel an order because the recipient is no longer at the delivery address.,High,Passed
-MSG-073,"My wallet payment failed, yet the amount hasn't been auto-refunded after 24 hours.",PAYMENT_ISSUE,Customer reports a failed wallet checkout payment that has not been automatically reversed within 24 hours.,High,Passed
-MSG-074,The phone case doesn't align with the camera cutout on my model even though the box says it fits.,PRODUCT_ISSUE,Customer reports a product fitment defect where the phone case cutout does not align with the device.,High,Passed
-MSG-075,My username isn't recognized anymore even though I've been a member for three years.,ACCOUNT_ISSUE,Customer cannot log in because their long-standing username is no longer recognized.,High,Passed
-MSG-076,Can I return an opened skincare product if it caused an allergic reaction?,REFUND_RETURN,Customer asks whether an opened skincare item can be returned due to an allergic reaction.,High,Passed
-MSG-077,The parcel arrived with the outer security tape sliced open and the charger missing inside.,DELIVERY_ISSUE,Customer reports a tampered package with cut security tape and a missing item upon delivery.,High,Passed
-MSG-078,I lost my tracking email—can you resend the shipment tracking number for my recent purchase?,ORDER_TRACKING,Customer requests their shipment tracking number to be resent after losing the tracking email.,High,Passed
-MSG-079,Stop my order #44120 from shipping; I picked the wrong size by accident.,CANCELLATION,Customer requests to stop and cancel an order before shipment due to selecting the wrong size.,High,Passed
-MSG-080,Why is the checkout charging me shipping fees when my cart total is above the free-delivery threshold?,PAYMENT_ISSUE,Customer questions unexpected shipping charges applied at checkout despite meeting the free-delivery threshold.,High,Passed
-MSG-081,The air fryer displays an E3 error code every time I set the temperature above 180°C.,PRODUCT_ISSUE,Customer reports a product malfunction where the air fryer shows an E3 error above 180°C.,High,Passed
-MSG-082,"I need to change my account's billing phone number, but the save button stays greyed out.",ACCOUNT_ISSUE,Customer cannot update their billing phone number due to a profile setting UI block where the save button is disabled.,Medium,Passed
-MSG-083,I'm requesting a partial refund because two out of the five spice jars arrived spoiled.,REFUND_RETURN,Customer explicitly requests a partial refund for spoiled spice jars received in their order.,High,Passed
-MSG-084,The courier rescheduled my delivery three times without contacting me once.,DELIVERY_ISSUE,Customer reports repeated unannounced delivery rescheduling by the courier.,High,Passed
-MSG-085,Is my order #66510 out for delivery today? I need to step out for an hour.,ORDER_TRACKING,Customer asks whether their order is out for delivery today to plan availability.,High,Passed
-MSG-086,"Since my order is delayed by a week, just cancel it and send my money back.",CANCELLATION,"Customer's primary request is to cancel an active delayed order, outweighing the secondary refund and delay context.",Medium,Passed
-MSG-087,My invoice shows GST wasn't included properly and my card was billed in USD instead of INR.,PAYMENT_ISSUE,Customer reports billing and tax discrepancies on their invoice and currency conversion.,High,Passed
-MSG-088,The Bluetooth speaker emits a loud static hum whenever the volume goes past 50%.,PRODUCT_ISSUE,Customer reports an audio defect where the Bluetooth speaker produces static above 50% volume.,High,Passed
-MSG-089,My account was suspended without any prior warning—please tell me why and how to appeal.,ACCOUNT_ISSUE,Customer seeks the reason for an unexpected account suspension and instructions to appeal.,High,Passed
-MSG-090,Where do I drop off my return package if I prefer not to wait for home pickup?,REFUND_RETURN,Customer asks for a drop-off location option for their return package.,High,Passed
-MSG-091,The delivery rider handed my parcel to a neighbor without asking for my permission.,DELIVERY_ISSUE,Customer reports an unauthorized courier drop-off to a neighbor without consent.,High,Passed
-MSG-092,Can you share the airway bill number for my international shipment #11890?,ORDER_TRACKING,Customer requests the airway bill tracking number for an international shipment.,High,Passed
-MSG-093,I'd like to cancel my annual membership plan before the free trial converts to a paid one.,CANCELLATION,Customer requests to cancel an annual membership before the free trial converts to a paid plan.,High,Passed
-MSG-094,Checkout keeps rejecting my corporate credit card with an 'AVS mismatch' notice.,PAYMENT_ISSUE,Customer reports repeated checkout payment rejections on a corporate card due to an AVS mismatch.,High,Passed
-MSG-095,The coffee grinder blades jammed on the very first grind and now the motor won't spin.,PRODUCT_ISSUE,Customer reports a mechanical failure where coffee grinder blades jammed and the motor stopped on first use.,High,Passed
-MSG-096,I'm locked out of my dashboard because the authenticator app on my old phone was wiped.,ACCOUNT_ISSUE,Customer cannot access their account dashboard after losing their 2FA authenticator app.,High,Passed
-MSG-097,"It's been 10 days since my cancellation was confirmed, and I still haven't received the refund.",REFUND_RETURN,Customer inquires about a delayed refund 10 days after their order cancellation was already confirmed.,High,Passed
-MSG-098,My fresh produce box arrived warm with melted ice packs because delivery took over 12 hours.,DELIVERY_ISSUE,Customer reports a late perishable delivery exceeding 12 hours that caused ice packs to melt.,Medium,Passed
-MSG-099,Why does the tracking page say 'In Transit to Destination' for the past six days with no city updates?,ORDER_TRACKING,Customer asks why tracking status has remained unchanged on In Transit for six days.,High,Passed
-MSG-100,Please cancel my backordered desk chair; I can't wait until the end of the month.,CANCELLATION,Customer requests to cancel a backordered item due to the extended wait time.,High,Passed
-MSG-101,"My Apple Pay transaction went through, but the order confirmation screen crashed before generating an ID.",PAYMENT_ISSUE,Customer reports a checkout payment-to-order sync failure where Apple Pay succeeded but confirmation crashed.,High,Passed
-MSG-102,The jeans I ordered smell strongly of chemicals and the dye rubbed off onto my hands.,PRODUCT_ISSUE,Customer reports a product quality defect involving strong chemical odor and dye transfer.,High,Passed
-MSG-103,Can you help me recover my old account? I no longer have access to the university email I signed up with.,ACCOUNT_ISSUE,Customer requests account recovery assistance after losing access to their registered email.,High,Passed
-MSG-104,I accidentally threw away the original shoebox—can I still return the shoes for a refund?,REFUND_RETURN,Customer asks about return eligibility for shoes without the original packaging.,High,Passed
-MSG-105,The courier marked my office address as 'Closed' at 11 AM on a Tuesday when our reception was open.,DELIVERY_ISSUE,Customer disputes a false failed-delivery attempt where the courier marked an open office as closed.,High,Passed
-MSG-106,Could you tell me what stage of fulfillment order #73209 is currently in?,ORDER_TRACKING,Customer asks for the current fulfillment stage of their order.,High,Passed
-MSG-107,I want to cancel my order because the delivery date got pushed past my travel date.,CANCELLATION,Customer requests to cancel an order because the revised delivery date conflicts with their travel.,High,Passed
-MSG-108,"My bank says the merchant hasn't claimed the pre-authorized hold, so my funds are stuck.",PAYMENT_ISSUE,Customer reports funds stuck on an unclaimed pre-authorization hold from a transaction.,High,Passed
-MSG-109,The screen protector arrived cracked right down the center inside its sealed sleeve.,PRODUCT_ISSUE,Customer reports receiving a cracked screen protector inside an intact sealed sleeve.,High,Passed
-MSG-110,"Every time I click 'My Orders' after logging in, the page redirects me back to the sign-in screen.",ACCOUNT_ISSUE,Customer experiences a login session redirect loop when trying to view their account orders page.,High,Passed
-MSG-111,I received a refund of $42 instead of $49—why was $7 deducted from my return?,REFUND_RETURN,Customer questions a $7 deduction from their expected return refund amount.,High,Passed
-MSG-112,My parcel was rerouted to a pickup locker 8 km away instead of being delivered to my apartment.,DELIVERY_ISSUE,Customer reports that the courier rerouted their parcel to a distant pickup locker instead of delivering to their apartment.,High,Passed
-MSG-113,Has the replacement item for ticket #50412 been shipped out yet?,ORDER_TRACKING,Customer asks whether a replacement shipment has been dispatched yet.,High,Passed
-MSG-114,Please cancel my duplicate order #88931; I clicked 'Place Order' twice when the page lagged.,CANCELLATION,Customer requests cancellation of an accidental duplicate order caused by page lag.,High,Passed
-MSG-115,The PayPal checkout popup closes automatically before I can approve the payment.,PAYMENT_ISSUE,Customer cannot complete checkout because the PayPal payment popup closes prematurely.,High,Passed
-MSG-116,The lipstick shade inside the tube doesn't match the label on the box and looks melted.,PRODUCT_ISSUE,Customer reports receiving a mismatched and melted cosmetic product.,High,Passed
-MSG-117,I'm not getting any password reset emails in my inbox or spam folder.,ACCOUNT_ISSUE,Customer is not receiving password reset emails needed to access their account.,High,Passed
-MSG-118,How long does it take for a return pickup to be approved after submitting photos?,REFUND_RETURN,Customer asks for the approval timeline for a return pickup request.,High,Passed
-MSG-119,The delivery executive left my fragile glassware parcel outside the apartment gate instead of handing it to security.,DELIVERY_ISSUE,Customer reports improper courier drop-off of fragile items outside the apartment gate.,High,Passed
-MSG-120,My order arrived broken AND the tracking still says 'In Transit'—should I return it or request a replacement?,REFUND_RETURN,Customer reports a broken item with stale tracking and asks whether to return or replace; flagged for manual review.,Low,Needs Manual Review
+Review_ID,Customer_Review,Sentiment_Label,Annotation_Reason,Annotator_Confidence,Quality_Check_Status
+REV-001,Battery lasts easily 2 days on normal use. Super happy with this phone!,Positive,Long battery life praised with enthusiasm,High,Approved
+REV-002,"Screen cracked within a week even with a case on, very disapointed.",Negative,Durability failure and explicit disappointment,High,Approved
+REV-003,"The box came with a 65W charger, USB-C cable, and a clear silicone case.",Neutral,Factual statement listing box contents,High,Approved
+REV-004,"Camera takes crisp night photos, tho the phone heats up a bit during 4K video.",Neutral,Mixed: praises camera but notes overheating,Medium,Needs Manual Review
+REV-005,Fingerprint sensor is super slow and fails half the time.,Negative,Hardware reliability complaint,High,Approved
+REV-006,Upgraded from an older model and the 120Hz display feels so smooth!!,Positive,Praises display smoothness,High,Approved
+REV-007,Ordered the 128GB Midnight Blue variant on Oct 12.,Neutral,Factual order metadata without sentiment,High,Approved
+REV-008,Call quality is crystal clear even in crowded places. Worth every penny.,Positive,Praises call clarity and value,High,Approved
+REV-009,Phone keeps restarting randomly after the latest software update.,Negative,Software stability issue,High,Approved
+REV-010,"Sleek design and lightweight, fits comfortably in one hand.",Positive,Praises ergonomics and design,High,Approved
+REV-011,"Good speaker volume, but the front camera is just okish for the price.",Neutral,"Mixed: positive speaker, lukewarm camera",Medium,Needs Manual Review
+REV-012,Does not support expandable microSD storage as mentioned in the specs.,Negative,Missing advertised feature,High,Approved
+REV-013,Fast charging goes from 0 to 80 percent in about 35 mins. Impressive!,Positive,Praises charging speed,High,Approved
+REV-014,Network reception drops frequently indoors while my old phone works fine.,Negative,Poor connectivity compared to old phone,High,Approved
+REV-015,Dual SIM slot supports two nano SIMs on 5G standby.,Neutral,Objective technical specification,High,Approved
+REV-016,"Love the display colors, battery life is average nothing special.",Neutral,"Mixed: praises display, lukewarm on battery",Medium,Needs Manual Review
+REV-017,"Worst mobile purchase ever, mic stopped working on day three.",Negative,Severe early hardware failure,High,Approved
+REV-018,Noise cancellation on these headphones blocks out my entire office chatter!,Positive,Praises noise cancellation effectiveness,High,Approved
+REV-019,Bluetooth keeps disconnecting from my laptop every 10 minutes. Annoying.,Negative,Connectivity defect and annoyance,High,Approved
+REV-020,The smart TV has 3 HDMI ports and 2 USB ports on the back panel.,Neutral,Factual hardware port description,High,Approved
+REV-021,"Sound quality is rich and bassy, definately recommend for music lovers.",Positive,Praises audio and recommends product,High,Approved
+REV-022,Power bank stopped holding a charge after just two months of light use.,Negative,Early product failure,High,Approved
+REV-023,"Keyboard keys are tactile and quiet, great for late night coding.",Positive,Praises typing feel and quietness,High,Approved
+REV-024,Monitor arrived with two dead pixels right in the center of the screen.,Negative,Defective screen on arrival,High,Approved
+REV-025,Paired the smartwatch with Android 14 using the companion app.,Neutral,Factual setup statement without opinion,High,Approved
+REV-026,"Picture sharpness is amazing, however the built-in speakers sound tinny.",Neutral,"Mixed: praises picture, criticizes speakers",Medium,Needs Manual Review
+REV-027,USB hub heats up noticeably when all four ports are used simultaneously.,Negative,Overheating concern during normal use,Medium,Approved
+REV-028,Wireless mouse is ergonomic and tracks smoothly even without a mousepad.,Positive,Praises ergonomics and tracking,High,Approved
+REV-029,Router range barely covers two rooms despite advertising 3000 sq ft coverage.,Negative,Fails to meet advertised coverage,High,Approved
+REV-030,The LED desk lamp has 3 brightness levels and a touch dimmer.,Neutral,Objective feature description,High,Approved
+REV-031,"Easy setup out of the box, connected to Wi-Fi in under two minutes.",Positive,Praises quick and easy setup,High,Approved
+REV-032,"Great battery backup on the speaker, but charging cable included is way too short.",Positive,Primary praise for battery; minor cable critique,Medium,Needs Manual Review
+REV-033,"Printer jams paper almost every alternate page, total waste of money.",Negative,Frequent malfunction and dissatisfaction,High,Approved
+REV-034,"Portable SSD transfers 10GB files in seconds, super compact too.",Positive,Praises transfer speed and portability,High,Approved
+REV-035,Checkout process was smooth and my coupon code applied without any glitch.,Positive,Smooth checkout and coupon experience,High,Approved
+REV-036,App crashed twice while I was trying to complete my UPI payment.,Negative,App stability failure during payment,High,Approved
+REV-037,Placed order #45892 using standard checkout on Friday evening.,Neutral,Factual order log without sentiment,High,Approved
+REV-038,"Love the wishlist and price drop alert features, saved me 1500 bucks!",Positive,Praises app features and savings,High,Approved
+REV-039,"Product photos looked bright red, actual item listed under specs was maroon.",Negative,Misleading product imagery vs specs,Medium,Approved
+REV-040,"Search filters are inaccurate, keeps showing out-of-stock items at the top.",Negative,Poor search usability,High,Approved
+REV-041,"Super easy return request, took less than 30 seconds on the website.",Positive,Praises fast return workflow,High,Approved
+REV-042,"Website layout is clean, though checkout takes too many confirmation clicks.",Neutral,Mixed: clean UI vs tedious checkout,Medium,Needs Manual Review
+REV-043,Hidden convenience fee appeared only on the final payment screen. Not cool.,Negative,Frustration over unexpected fee,High,Approved
+REV-044,Order tracking page shows live status updates from warehouse to dispatch.,Neutral,Factual description of tracking feature,High,Approved
+REV-045,Great festive sale discounts and fast wallet refund when I cancelled an item.,Positive,Praises discounts and refund speed,High,Approved
+REV-046,Cart items disappeared after logging in on mobile browser.,Negative,Functional bug losing cart data,High,Approved
+REV-047,Size chart was accurate and helped me pick the right fit on the first try.,Positive,Helpful and accurate sizing guide,High,Approved
+REV-048,Unable to apply gift card balance along with debit card payment.,Negative,Payment limitation frustration,High,Approved
+REV-049,Account settings allow switching between email and SMS order alerts.,Neutral,Factual statement about settings,High,Approved
+REV-050,"Nice collection of brands, but shipping charges on small orders are high.",Neutral,"Mixed: praises selection, dislikes shipping cost",Medium,Needs Manual Review
+REV-051,"Fake reviews seem flooded on top listings, hard to trust ratings anymore.",Negative,Distrust in platform review integrity,High,Approved
+REV-052,"Recieved my package in less than 24 hours, neatly packed and undamaged!",Positive,Praises fast and intact delivery,High,Approved
+REV-053,Delivery was delayed by 5 days with zero updates from the courier partner.,Negative,Significant delay and lack of tracking,High,Approved
+REV-054,Courier handed over the parcel at the main security gate at 2:15 PM.,Neutral,Factual delivery timestamp and location,High,Approved
+REV-055,"Outer box was completely crushed and wet, lucky the item inside survived.",Negative,Poor package handling during transit,High,Approved
+REV-056,Delivery executive was polite and called 10 minutes before arriving.,Positive,Praises courteous and communicative driver,High,Approved
+REV-057,Marked as delivered on the app even though nobody came to my address!,Negative,False delivery status update,High,Approved
+REV-058,"Same-day delivery worked as promised, got it right before my trip.",Positive,Reliable same-day delivery,High,Approved
+REV-059,"Package arrived two days late, however the fragile item was bubble-wrapped well.",Neutral,Mixed: late delivery vs good protective packing,Medium,Needs Manual Review
+REV-060,"Shipping label had my wrong phone number printed, caused unnecessary delay.",Negative,Labeling error causing delivery delay,High,Approved
+REV-061,Order was shipped via BlueDart from the Mumbai fulfillment center.,Neutral,Factual shipping carrier information,High,Approved
+REV-062,Superb!! Delivered on Sunday morning even during heavy rain.,Positive,Enthusiastic praise for weather-resilient delivery,High,Approved
+REV-063,Courier refused to wait 2 minutes for open-box inspection and left.,Negative,Uncooperative delivery behavior,High,Approved
+REV-064,"Eco-friendly paper packaging with zero plastic tape, loved this initiative.",Positive,Praises sustainable packaging,High,Approved
+REV-065,Item got stuck at the local hub for four days without any movement.,Negative,Transit delay at local hub,High,Approved
+REV-066,Delivery slot was scheduled between 9 AM and 1 PM.,Neutral,Factual delivery window,High,Approved
+REV-067,"Fast dispatch from seller, though local courier took an extra day to deliver.",Neutral,"Mixed: fast seller dispatch, slight courier delay",Medium,Needs Manual Review
+REV-068,"Wrong item delivered in my parcel, got a kettle instead of a toaster.",Negative,Fulfillment error (wrong product),High,Approved
+REV-069,"Support agent Priya resolved my refund issue in 5 minutes, very helpful!",Positive,Fast and helpful customer support,High,Approved
+REV-070,Waited 40 minutes on hold only for the call to disconnect automatically.,Negative,Long wait time and dropped call,High,Approved
+REV-071,Spoke with customer care via live chat regarding warranty registration.,Neutral,Factual interaction log without sentiment,High,Approved
+REV-072,Chatbot keeps looping the same generic answers and never connects to a human.,Negative,Frustrating automated support loop,High,Approved
+REV-073,They replaced my defective headphones within 48 hours without any hassle.,Positive,Hassle-free and fast replacement,High,Approved
+REV-074,Agent was rude and closed my ticket without actually solving the problem.,Negative,Poor agent behavior and unresolved issue,High,Approved
+REV-075,"Polite support team, though it took three follow-up emails to get a response.",Neutral,Mixed: polite staff vs slow response,Medium,Needs Manual Review
+REV-076,Email support replied with clear troubleshooting steps that fixed my issue.,Positive,Effective and clear support resolution,High,Approved
+REV-077,No callback received despite promising a resolution within 24 hours.,Negative,Broken support promise,High,Approved
+REV-078,Ticket #99214 was logged under the billing inquiry department.,Neutral,Factual ticket routing record,High,Approved
+REV-079,"Amazing after-sales service, technician visited next day for installation.",Positive,Prompt next-day technician visit,High,Approved
+REV-080,Refund has been stuck in processing for 2 weeks and nobody has answers.,Negative,Delayed refund and lack of clarity,High,Approved
+REV-081,"Quick response on Twitter DM, got my replacement approved immediately.",Positive,Fast social support and approval,High,Approved
+REV-082,"Support staff was friendly, but they couldn't override the strict return policy.",Neutral,Mixed: friendly staff vs inflexible policy,Low,Needs Manual Review
+REV-083,Customer care hours are 9 AM to 8 PM Monday through Saturday.,Neutral,Factual operating hours,High,Approved
+REV-084,Helpful follow-up call to confirm whether my replacement arrived safely.,Positive,Proactive post-replacement check-in,High,Approved
+REV-085,"Stitching and fabric feel premium, way better than what I expected for this price.",Positive,Exceeds quality expectations for price,High,Approved
+REV-086,"Plastic hinge snapped on the very first day, super cheap build quality.",Negative,Immediate structural breakage,High,Approved
+REV-087,Product weighs 450 grams and has a matte black finish.,Neutral,Objective weight and finish specs,High,Approved
+REV-088,Color faded badly after just one gentle machine wash. Very poor.,Negative,Poor fabric dye durability,High,Approved
+REV-089,"Sturdy stainless steel body, no leaks at all even when shaken hard.",Positive,Praises durability and leak-proof build,High,Approved
+REV-090,Zipper gets stuck halfway almost every time I open the backpack.,Negative,Defective zipper mechanism,High,Approved
+REV-091,"Looked great out of the box, however paint started chipping after two weeks.",Negative,"Initial look good, but durability failed early",Medium,Needs Manual Review
+REV-092,"Gud quality product, thick material and neat finishing.",Positive,Clear praise despite casual spelling,High,Approved
+REV-093,Strong chemical smell when unpacked that hasn't gone away after 3 days.,Negative,Unpleasant persistent odor,High,Approved
+REV-094,Includes a 1-year manufacturer warranty card inside the box.,Neutral,Factual warranty inclusion statement,High,Approved
+REV-095,"Exact match to the dimensions listed on the product page, feels very solid.",Positive,Accurate dimensions and solid feel,High,Approved
+REV-096,"Handle feels a bit wobbly, though the blades themselves are sharp.",Neutral,Mixed: sharp blades vs wobbly handle,Low,Needs Manual Review
+REV-097,Sole came unglued from the shoe after walking in light rain once.,Negative,Poor adhesive/construction quality,High,Approved
+REV-098,"Soft cushion padding and breathable mesh, comfortable for long hours.",Positive,Praises comfort and material,High,Approved
+REV-099,Received a scratched unit that looks clearly used or refurbished.,Negative,Used/damaged product sent as new,High,Approved
+REV-100,"Decent build for a budget item, nothing extraordinary but does the job.",Neutral,Lukewarm/neutral assessment,High,Approved
